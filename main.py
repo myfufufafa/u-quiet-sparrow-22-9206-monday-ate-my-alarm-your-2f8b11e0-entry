@@ -1,3 +1,11 @@
+"""Deterministic entry writer.
+
+Writes the fixed ENTRY text to entry.txt with a single trailing
+newline, UTF-8 encoding, and LF line endings. The output is
+byte-identical on every run: no randomness, timestamps, or
+environment-dependent content is included.
+"""
+
 import os
 
 ENTRY = (
